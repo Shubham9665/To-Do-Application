@@ -1,0 +1,136 @@
+
+
+
+
+/* Main container */
+.task {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  width: 420px;
+  max-width: 100%;
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #2d3748;
+  margin-bottom: 20px;
+}
+
+/* Input row */
+.input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input input[type="text"] {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s ease-in-out;
+}
+
+.input input[type="text"]:focus {
+  border-color: #4299e1;
+  box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.25);
+}
+
+/* Primary button */
+.input button {
+  background: #3182ce;
+  border: none;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.input button:hover {
+  background: #2b6cb0;
+}
+
+/* Task list */
+ol {
+  list-style: none;
+  margin-top: 10px;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  padding: 10px 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+/* Checkbox */
+input[type="checkbox"] {
+  margin-right: 12px;
+  width: 16px;
+  height: 16px;
+  accent-color: #3182ce;
+  cursor: pointer;
+}
+
+/* Task text */
+span {
+  flex-grow: 1;
+  font-size: 1rem;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+/* Editable mode */
+.f {
+  border: 1px dashed #63b3ed;
+  background: #ebf8ff;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+/* Completed task */
+.crossed {
+  text-decoration: line-through;
+  color: #718096;
+}
+
+/* Action buttons */
+li button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+/* Edit button */
+li button:first-of-type {
+  background: #38a169;
+  color: #fff;
+}
+li button:first-of-type:hover {
+  background: #2f855a;
+}
+
+/* Delete button */
+li button:last-of-type {
+  background: #e53e3e;
+  color: #fff;
+}
+li button:last-of-type:hover {
+  background: #c53030;
+}
